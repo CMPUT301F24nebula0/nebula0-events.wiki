@@ -13,7 +13,7 @@
 # Organizer
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Create new events (add event details, posters, and other media)  | Event |
+| Create new events for their facility (add event details, posters, and other media)  | Event, Facility |
 | Generate and store a unique QR code for each event|QRCode|
 | View the list of participants and manage waiting lists|Event, Entrant|
 | Notify entrants of event status (selected, canceled, updates)|Notification, Entrant|
@@ -33,7 +33,8 @@
 # Facility
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-|hold facility info||
+|Stores all events hosted and created by its organizer|Organizer, Event|
+|Holds facility info, including location and organizer|Organizer|
 
 # Event
 | Responsibilities  | Collaborators |
@@ -45,7 +46,6 @@
 |Allow QR code-based event access and participation|QRCode, Entrant|
 |Provide event details to entrants when queried or scanned| QRCode, Entrant|
 |Notify participants about their event status (invited, declined, etc.)|Notification|
-
 
 # Lottery
 | Responsibilities  | Collaborators |
