@@ -48,16 +48,41 @@
 
 
 # Lottery
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Randomly select participants from the waiting list based on event capacity|Event, Entrant|
+|Draw replacement participants if a selected entrant cancels or declines|Event, Entrant|
 
 # Image
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Upload and manage event posters and profile pictures|Profile, Event|
+|Remove or update event posters as needed|Organizer, Admin|
 
 # Profile
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Store and manage personal information (name, email, phone number, etc.)|Entrant|
+|Allow entrants to update their personal details|Entrant|
+|Store and manage profile picture (upload, remove, or generate default profile picture)|Entrant, Image|
 
 # QRCode
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Generate unique QR codes for each event|Event, Organizer|
+|Allow entrants to scan QR codes to view event details and sign up|Entrant, Event|
+|Store and retrieve hash data for verification|Event|
 
 # Notification
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Send notifications to entrants when selected or not selected for an event|Entrant, Event|
+|Notify organizers when participants confirm or decline an event invitation|Organizer, Entrant|
+|Allow entrants to opt in or out of notifications from organizers and admins|Entrant|
 
 # DeviceManager
-
-
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Identify the entrant's device for auto-login|Entrant, Profile|
+|Handle security and token-based authentication|Entrant|
 
