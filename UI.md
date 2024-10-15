@@ -13,6 +13,8 @@ US 01.01.01, US 01.06.01, US 01.08.01
 
 # Entrant Leave Waiting List
 US 01.01.02
+![image](https://github.com/user-attachments/assets/ad5c95fa-8c1b-4854-94a5-a1c74c60d1f4)
+
 
 # Entrant Accept or Decline
 US 01.05.02 and US 01.05.03
