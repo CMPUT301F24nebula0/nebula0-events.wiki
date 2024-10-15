@@ -39,11 +39,18 @@ US 02.01.01, US 02.02.01-02.04.02, US 02.05.02
 # Organizer View Winning, Canceled, Final Entrants
 US 02.06.01-02.06.03
 
+![image](https://github.com/user-attachments/assets/4e162864-d46b-4773-b1b9-d646f25be9d6)
+
+
 # Organizer Cancel Winning Entrants who have yet to sign up
 02.06.04
 
 # Organizer Send Notification to Winning, Losing, and All Entrants
 US 02.07.01-02.07.03
+These messages appear as notifications to the user.
+
+![image](https://github.com/user-attachments/assets/02f223c5-8416-43bc-9202-31eb492973a1)
+
 
 
 # Admin Actions
