@@ -1,5 +1,6 @@
 # Register and Modify Account
-These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01 
+These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
+
 ![image](https://github.com/user-attachments/assets/1c0046ed-0457-4048-a87c-e13a7f33de77)
 ![image](https://github.com/user-attachments/assets/8468e8dc-9191-41a1-81e3-25d3dbc42d47)
 
@@ -8,25 +9,37 @@ These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
 
 # Entrant Scan, View, Join Waiting List
 US 01.01.01, US 01.06.01, US 01.08.01
-![image](https://github.com/user-attachments/assets/ca979952-b008-4947-9f6e-f4b7e2267c7d)
+![image](https://github.com/user-attachments/assets/f2e2110f-8ed6-4aa1-8213-314c05cd77a4)
 
 
 # Entrant Leave Waiting List
 US 01.01.02
 ![image](https://github.com/user-attachments/assets/ad5c95fa-8c1b-4854-94a5-a1c74c60d1f4)
 
+# Entrant Accept or Decline Invite and Receive Notifications
+US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, US 01.05.03
 
-# Entrant Accept or Decline
-US 01.05.02 and US 01.05.03
+![image](https://github.com/user-attachments/assets/ea4b9378-4f4d-4151-88f9-9f334871ee3d)
 
-# Notifications
-US 01.04.01, US 01.04.02, US 01.05.02, US 01.05.03
+
 
 # Organizer Create And Manage Facility Profile
 #US 02.01.03
 
+![image](https://github.com/user-attachments/assets/173b6cbf-2d76-44cf-978b-7f8e94add63e)
+
+
 # Organizer Create and Manage Event
-US 02.01.01, US 02.02.
+US 02.01.01, US 02.02.01-02.04.02, US 02.05.02
+
+# Organizer View Winning, Canceled, Final Entrants
+US 02.06.01-02.06.03
+
+# Organizer Cancel Winning Entrants who have yet to sign up
+02.06.04
+
+# Organizer Send Notification to Winning, Losing, and All Entrants
+US 02.07.01-02.07.03
 
 
 # Admin Actions
@@ -37,6 +50,6 @@ These mock-ups and flows cover US 03.01.01-03.06.01.
 ![image](https://github.com/user-attachments/assets/d92a52a6-4848-49c3-9ff4-1400fc2617d3)
 
 # Notes
-US 01.05.01 and US 02.01.02 are not pictured as they are automatic background functionalities
+US 01.05.01, US 02.01.02, US 02.05.01, and US 02.05.03 are not pictured as they are automatic background functionalities
 
 
