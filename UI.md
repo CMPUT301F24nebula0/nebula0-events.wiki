@@ -32,6 +32,10 @@ US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, U
 # Organizer Create and Manage Event
 US 02.01.01, US 02.02.01-02.04.02, US 02.05.02
 
+![image](https://github.com/user-attachments/assets/090e5c43-95e5-43f0-9079-e29397c1a8ed)
+![image](https://github.com/user-attachments/assets/e2e6599a-40af-4a86-827c-e03a390a0126)
+
+
 # Organizer View Winning, Canceled, Final Entrants
 US 02.06.01-02.06.03
 
