@@ -1,4 +1,9 @@
-Welcome to the nebula0-events wiki!
+# Welcome to the nebula0-events wiki!
 
-Work-in-progress UI diagrams can be found here:
-https://www.figma.com/design/uEOA7XSGJOeGSBHD5YSzwQ/PickMe?node-id=0-1&t=uetNGMuZNJIiIFkG-1
+## Information on where to find part 2 deliverables:
+### 1. Product Backlog
+This is best viewed from the EventLottery project's "PER View" which highlights priority, risk, milestone, and story points.
+### 2. User Interface Mockups and Storyboard Sequences
+See the Wiki page "UI"
+### 3. Object-Oriented Analysis
+See the Wiki page "CRC cards"
