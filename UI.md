@@ -8,7 +8,7 @@ These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
 
 # Entrant Scan, View, Join Waiting List
 US 01.01.01, US 01.06.01, US 01.08.01
-![image](https://github.com/user-attachments/assets/784bd65c-61f6-4ac0-977b-d55bcc482cf2)
+![image](https://github.com/user-attachments/assets/ca979952-b008-4947-9f6e-f4b7e2267c7d)
 
 
 # Entrant Leave Waiting List
