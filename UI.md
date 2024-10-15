@@ -30,26 +30,28 @@ US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, U
 
 
 # Organizer Create and Manage Event
-US 02.01.01, US 02.02.01-02.04.02, US 02.05.02
+US 02.01.01, US 02.02.01, US02.02.03-02.04.02, US 02.05.02
 
 ![image](https://github.com/user-attachments/assets/090e5c43-95e5-43f0-9079-e29397c1a8ed)
 ![image](https://github.com/user-attachments/assets/e2e6599a-40af-4a86-827c-e03a390a0126)
 
 
 # Organizer View Winning, Canceled, Final Entrants
-US 02.06.01-02.06.03
+US 02.02.02, US 02.06.01-02.06.03
 
-![image](https://github.com/user-attachments/assets/4e162864-d46b-4773-b1b9-d646f25be9d6)
+![image](https://github.com/user-attachments/assets/cc0fea7d-3e80-4175-bd87-3f03590713bc)
 
 
 # Organizer Cancel Winning Entrants who have yet to sign up
-02.06.04
+US 02.06.04
+![image](https://github.com/user-attachments/assets/d0495fc5-ede0-4c35-ba9a-69d484b2749c)
+
 
 # Organizer Send Notification to Winning, Losing, and All Entrants
 US 02.07.01-02.07.03
 These messages appear as notifications to the user.
 
-![image](https://github.com/user-attachments/assets/02f223c5-8416-43bc-9202-31eb492973a1)
+![image](https://github.com/user-attachments/assets/ddc78d0c-ab28-40e4-9d38-35525c664c5f)
 
 
 
