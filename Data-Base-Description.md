@@ -37,6 +37,7 @@ eventID - Unique identifier produced for the event (string)
 * selectedParticipants - list of userID
 * confirmedParticipants - list of userID
 * canceledParticipants - list of userID
+* might be easier to go for a similar subcollection style as EntrantEventsSubcollection here instead of 4 lists
 
 Note that an organizer can only have one facility and that all their events must be held at this facility so we can retrieve location info through the organizerID
 
