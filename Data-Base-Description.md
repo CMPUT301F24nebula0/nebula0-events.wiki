@@ -33,13 +33,16 @@ eventID - Unique identifier produced for the event (string)
 * capacity - int
 * qrID - hash or URL
 * registrationOpen - bool (closes when date passes or at capacity)
-* waitlistedParticipants - list of userID
-* selectedParticipants - list of userID
-* confirmedParticipants - list of userID
-* canceledParticipants - list of userID
-* might be easier to go for a similar subcollection style as EntrantEventsSubcollection here instead of 4 lists
+* EventRegistrants - subcollection
 
 Note that an organizer can only have one facility and that all their events must be held at this facility so we can retrieve location info through the organizerID
+
+### EventRegistrants
+**Key:**<br>
+deviceID - Unique Identifier of user who has registered
+
+**Values:**
+* status - ENUM(WAITLISTED, SELECTED, CONFIRMED, CANCELED)
 
 
 ## qrCodes
@@ -61,6 +64,7 @@ facilityID-Unique identifier produced for the facility (string)
 ## Notifications
 **Key:**<br>
 userID
+
 **Value:** 
 * UserNotificationSubcollection
 
