@@ -117,4 +117,11 @@ These mock-ups and flows cover US 03.01.01-03.06.01.
 ## Notes
 US 01.05.01, US 02.01.02, US 02.05.01, and US 02.05.03 are not pictured as they are automatic background functionalities
 
+# Part 3 Updates
+Main Screens remain largely unchanged, though styling has yet to be implemented.<br>
+There is one key difference to flow which is how Organizer messages entrants. The new flow is pictured below.<br>
+From the organizers event detail view, they can click a button to open a new page where they can message entrants.
+
+![flow drawio](https://github.com/user-attachments/assets/22f61f58-6615-4263-bdc8-abae84a2316d)
+
 
