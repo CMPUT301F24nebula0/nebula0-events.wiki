@@ -107,7 +107,7 @@ US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, U
 ## Organizer Create And Manage Facility Profile
 US 02.01.03
 
-![image](https://github.com/user-attachments/assets/173b6cbf-2d76-44cf-978b-7f8e94add63e)
+![createFacility drawio](https://github.com/user-attachments/assets/03312aea-f964-418e-93f4-2b9ab1db5054)
 
 
 ## Organizer Create and Manage Event
