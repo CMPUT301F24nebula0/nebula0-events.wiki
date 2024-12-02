@@ -42,7 +42,7 @@ Viewed by potential entrants for an event. Allowing them to see event informatio
 ## Organizer Screen
 Organizer screen allows users to view past/upcoming events and create new events.
 
-![image](https://github.com/user-attachments/assets/c51d0f7f-d9b2-4f25-bbbd-5d47b4ac8a22)
+
 <img width="200" alt="organized-event-with-event" src="https://github.com/user-attachments/assets/6ed68b26-7b4e-409c-88a0-c34efac63486">
 
 
