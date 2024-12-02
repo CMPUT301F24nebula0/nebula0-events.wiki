@@ -96,4 +96,4 @@ All images (profile pictures and event posters) are stored in Firebase Storage a
 
 # More info on Notification Generation
 Notifications are generated using a Firebase Function `notifyUserOnDocumentAdd`, which listens to Notifications collection.
-When a new document is added, the function is triggered and generates a notification for the user via Firebase Clouse Messaging
+When a new document is added, the function is triggered and generates a notification for the user via Firebase Cloud Messaging
