@@ -69,10 +69,10 @@ Organizers can send messages to entrants registered in a specific event. They ca
 <img width="202" alt="message-entrants" src="https://github.com/user-attachments/assets/4585f46c-f274-47ae-b978-c63b65696a8c">
 
 
-### Admin Mode
-Admin home screen allows browsing and removal of Events, Profiles, Images, Facilities, and QR Codes
+## Admin Mode
+Admin home screen allows browsing and removal of Events, Profiles, Images, Facilities, and QR Codes.
 
-![image](https://github.com/user-attachments/assets/113a22fa-958e-436c-9b73-8d3139f97c9e)
+<img width="200" alt="admin-screen" src="https://github.com/user-attachments/assets/3725d228-9e05-4858-b5c3-c7baee4afd39">
 
 
 
