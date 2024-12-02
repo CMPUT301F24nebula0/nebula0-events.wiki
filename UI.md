@@ -84,10 +84,6 @@ These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
 
 <img width="645" alt="Screen Shot 2024-12-02 at 1 17 38 PM" src="https://github.com/user-attachments/assets/c6082577-df53-4266-90c9-a6a879b849f1">
 
-
-![image](https://github.com/user-attachments/assets/1c0046ed-0457-4048-a87c-e13a7f33de77)
-![image](https://github.com/user-attachments/assets/8468e8dc-9191-41a1-81e3-25d3dbc42d47)
-
 ## Switch between Entrant and Organizer for different home view modes
 ![image](https://github.com/user-attachments/assets/e560061d-38be-42d4-a88c-a097227e2e7c)
 
