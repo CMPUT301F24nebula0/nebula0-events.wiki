@@ -100,7 +100,7 @@ US 01.01.02
 ## Entrant Accept or Decline Invite and Receive Notifications
 US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, US 01.05.03
 
-![image](https://github.com/user-attachments/assets/ea4b9378-4f4d-4151-88f9-9f334871ee3d)
+![AcceptEventInvitation drawio](https://github.com/user-attachments/assets/671e5a72-5d9e-4d06-b2e2-2fdbbaf182d6)
 
 
 
