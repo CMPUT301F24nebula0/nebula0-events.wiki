@@ -132,7 +132,7 @@ US 02.06.04
 US 02.07.01-02.07.03
 These messages appear as notifications to the user.
 
-![image](https://github.com/user-attachments/assets/ddc78d0c-ab28-40e4-9d38-35525c664c5f)
+![MessageEntrants drawio](https://github.com/user-attachments/assets/3782135f-a1c8-4ea8-b5dd-62cf67c74296)
 
 
 ## Admin Actions
