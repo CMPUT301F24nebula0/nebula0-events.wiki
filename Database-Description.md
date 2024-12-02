@@ -43,7 +43,6 @@ eventID - Unique identifier produced for the event (string)
 * eventDescription - string
 * eventName - string
 * geolocationRequired - bool
-* geolocationRequirement - int
 * hashedQRCode - string
 * numberOfAttendees - int
 * organizerID - string
