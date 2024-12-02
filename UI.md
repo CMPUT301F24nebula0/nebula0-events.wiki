@@ -4,7 +4,6 @@
 ## User Info Screen
 Allows user to view and modify their contact info, profile picture, and notification settings. It also provides buttons to switch to Account Info Screen, drop down menu to switch to Organizer View (if entrant also acts as organizer), and button to open QR code scanner to register for an event.
 
-![image](https://github.com/user-attachments/assets/5635837f-2a74-4d25-b3c4-fdb7c9772de9)
 <img width="203" alt="user-info" src="https://github.com/user-attachments/assets/0b19478b-a2db-4c85-9d56-c8d9f4fc3b93">
 
 
@@ -25,7 +24,7 @@ User home screen is the basic home screen where all users begin from after signi
 ## Entrant Screen
 Entrant screen allows users to view the events they have successfully been selected for and joined, events they are on the waitlist for, and notifications (see Notifications).
 
-![image](https://github.com/user-attachments/assets/d115f194-2128-42e5-92dc-9bff6d5433be)
+//![image](https://github.com/user-attachments/assets/d115f194-2128-42e5-92dc-9bff6d5433be)
 <img width="200" alt="registered-events" src="https://github.com/user-attachments/assets/b78b83a8-f5df-4446-aeed-c846d65c27c4">
 
 
