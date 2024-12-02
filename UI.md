@@ -69,7 +69,7 @@ Organizers can send messages to entrants registered in a specific event. They ca
 <img width="202" alt="message-entrants" src="https://github.com/user-attachments/assets/4585f46c-f274-47ae-b978-c63b65696a8c">
 
 
-## Admin Mode
+## Admin Screen
 Admin home screen allows browsing and removal of Events, Profiles, Images, Facilities, and QR Codes.
 
 <img width="200" alt="admin-screen" src="https://github.com/user-attachments/assets/3725d228-9e05-4858-b5c3-c7baee4afd39">
@@ -84,24 +84,24 @@ These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
 
 <img width="645" alt="Screen Shot 2024-12-02 at 1 17 38 PM" src="https://github.com/user-attachments/assets/c6082577-df53-4266-90c9-a6a879b849f1">
 
+
 ## Entrant Scan, View, Join Waiting List
 US 01.01.01, US 01.06.01, US 01.08.01
 
 <img width="655" alt="Screen Shot 2024-12-02 at 1 23 48 PM" src="https://github.com/user-attachments/assets/44f76a83-3972-4290-90f3-0c2c97b57e56">
-
-![image](https://github.com/user-attachments/assets/f2e2110f-8ed6-4aa1-8213-314c05cd77a4)
+![signupForEvent drawio](https://github.com/user-attachments/assets/3cc68b89-d805-4314-92eb-4ccd265adea3)
 
 
 ## Entrant Leave Waiting List
 US 01.01.02
 
-![image](https://github.com/user-attachments/assets/ad5c95fa-8c1b-4854-94a5-a1c74c60d1f4)
+![unregisterForEvent drawio](https://github.com/user-attachments/assets/602e62a4-dded-45c3-8c34-a66e851caa7d)
+
 
 ## Entrant Accept or Decline Invite and Receive Notifications
 US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, US 01.05.03
 
 ![AcceptEventInvitation drawio](https://github.com/user-attachments/assets/671e5a72-5d9e-4d06-b2e2-2fdbbaf182d6)
-
 
 
 ## Organizer Create And Manage Facility Profile
