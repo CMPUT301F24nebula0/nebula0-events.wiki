@@ -102,6 +102,7 @@ US 01.01.02
 US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, US 01.05.03
 
 ![image](https://github.com/user-attachments/assets/ea4b9378-4f4d-4151-88f9-9f334871ee3d)
+![AcceptEventInvitation drawio](https://github.com/user-attachments/assets/3bf86d64-2a5e-4da5-a70f-ceb4409906dc)
 
 
 
@@ -109,19 +110,19 @@ US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, U
 US 02.01.03
 
 ![image](https://github.com/user-attachments/assets/173b6cbf-2d76-44cf-978b-7f8e94add63e)
+![createFacility drawio](https://github.com/user-attachments/assets/49360be0-cfb7-4e00-ba2a-02d41655ad6e)
 
 
 ## Organizer Create and Manage Event
 US 02.01.01, US 02.02.01, US02.02.03-02.04.02, US 02.05.02
 
-![image](https://github.com/user-attachments/assets/090e5c43-95e5-43f0-9079-e29397c1a8ed)
-![image](https://github.com/user-attachments/assets/e2e6599a-40af-4a86-827c-e03a390a0126)
+![createEvent drawio](https://github.com/user-attachments/assets/feff5f8f-f0b9-4de3-b0a2-bf324b19cc17)
 
 
 ## Organizer View Winning, Canceled, Final Entrants
 US 02.02.02, US 02.06.01-02.06.03
 
-![image](https://github.com/user-attachments/assets/cc0fea7d-3e80-4175-bd87-3f03590713bc)
+![ShowParticipants drawio](https://github.com/user-attachments/assets/77776893-cf41-4c7d-9c08-98637aabddd7)
 
 
 ## Organizer Cancel Winning Entrants who have yet to sign up
