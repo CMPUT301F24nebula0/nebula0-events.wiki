@@ -113,8 +113,7 @@ US 02.01.03
 ## Organizer Create and Manage Event
 US 02.01.01, US 02.02.01, US02.02.03-02.04.02, US 02.05.02
 
-![image](https://github.com/user-attachments/assets/090e5c43-95e5-43f0-9079-e29397c1a8ed)
-![image](https://github.com/user-attachments/assets/e2e6599a-40af-4a86-827c-e03a390a0126)
+![createEvent drawio](https://github.com/user-attachments/assets/d81a9332-7f79-4dc7-9aa7-ecfd6e05511d)
 
 
 ## Organizer View Winning, Canceled, Final Entrants
