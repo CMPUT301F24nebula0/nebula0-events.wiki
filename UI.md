@@ -1,6 +1,12 @@
 # Main Screens
 
 
+## Sign-up Screen
+First screen that first-time users encounter. They can sign up by creating a profile. Data in this profile can be edited later.
+
+<img width="200" alt="signup" src="https://github.com/user-attachments/assets/a7cd2fce-2fd9-4c89-a83e-40389213f91c">
+
+
 ## User Info Screen
 Allows user to view and modify their contact info, profile picture, and notification settings. It also provides buttons to switch to Account Info Screen, drop down menu to switch to Organizer View (if entrant also acts as organizer), and button to open QR code scanner to register for an event.
 
