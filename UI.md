@@ -51,8 +51,7 @@ Organizer screen allows users to view past/upcoming events and create new events
 #### Create/View Event Screen
 Used by organizer to display event information such as description, registration deadline, promotional poster/photo, generated QR code, participant capacity, and geolocation requirements.
 
-![image](https://github.com/user-attachments/assets/ffaec0de-0fc5-44f1-bbfc-56850e777899) 
-![image](https://github.com/user-attachments/assets/89e4de9d-afe8-41a5-a53f-15cd74653f25)
+
 <img width="203" alt="event-creation" src="https://github.com/user-attachments/assets/6e41ab98-8ac6-4914-855e-ba0762dd59fb">
 <img width="200" alt="organizer-event-details-they-organized" src="https://github.com/user-attachments/assets/0c361f8e-082d-403f-9aa3-72f1e2be3886">
 
