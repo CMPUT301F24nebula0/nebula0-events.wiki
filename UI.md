@@ -138,9 +138,8 @@ These messages appear as notifications to the user.
 Admin accounts have a different home screen view, allowing them to select what items to browse and remove if inappropriate content is found.
 These mock-ups and flows cover US 03.01.01-03.06.01.
 
-![image](https://github.com/user-attachments/assets/b20159ea-8850-45a4-a288-a8770b494399)
-![image](https://github.com/user-attachments/assets/8ad2598f-8854-49d4-9d9f-e7f484aad960)
-![image](https://github.com/user-attachments/assets/d92a52a6-4848-49c3-9ff4-1400fc2617d3)
+![admin drawio](https://github.com/user-attachments/assets/aaf3eeb0-cdce-4887-918f-d64f14b3ab49)
+
 
 ## Notes
 US 01.05.01, US 02.01.02, US 02.05.01, and US 02.05.03 are not pictured as they are automatic background functionalities
