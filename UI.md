@@ -4,7 +4,7 @@
 ## User Info Screen
 Allows user to view and modify their contact info, profile picture, and notification settings. It also provides buttons to switch to Account Info Screen, drop down menu to switch to Organizer View (if entrant also acts as organizer), and button to open QR code scanner to register for an event.
 
-<img width="203" alt="user-info" src="https://github.com/user-attachments/assets/0b19478b-a2db-4c85-9d56-c8d9f4fc3b93">
+<img width="200" alt="user-info" src="https://github.com/user-attachments/assets/0b19478b-a2db-4c85-9d56-c8d9f4fc3b93">
 
 
 ### User-Specific Screens
@@ -12,7 +12,7 @@ Allows user to view and modify their contact info, profile picture, and notifica
 #### Create Facility
 Allows users to create a facility where they can then organize events for other users to join.
 
-<img width="202" alt="create-facility" src="https://github.com/user-attachments/assets/11d47b28-530b-4a1c-bc4c-9eda8379ae17">
+<img width="200" alt="create-facility" src="https://github.com/user-attachments/assets/11d47b28-530b-4a1c-bc4c-9eda8379ae17">
 
 
 ## User Home Screen
@@ -51,7 +51,7 @@ Organizer screen allows users to view past/upcoming events and create new events
 Used by organizer to display event information such as description, registration deadline, promotional poster/photo, generated QR code, participant capacity, and geolocation requirements.
 
 
-<img width="203" alt="event-creation" src="https://github.com/user-attachments/assets/6e41ab98-8ac6-4914-855e-ba0762dd59fb">
+<img width="200" alt="event-creation" src="https://github.com/user-attachments/assets/6e41ab98-8ac6-4914-855e-ba0762dd59fb">
 <img width="200" alt="organizer-event-details-they-organized" src="https://github.com/user-attachments/assets/0c361f8e-082d-403f-9aa3-72f1e2be3886">
 
 
@@ -59,14 +59,14 @@ Used by organizer to display event information such as description, registration
 Viewed by the organizer for a specific event. By clicking on a participant, they can see geolocation of where entrants registered from, message all entrants or entrants with specific registration status. Allows organizers to cancel winning entrants who have not confirmed their registration in time.
 
 
-<img width="203" alt="see-participants" src="https://github.com/user-attachments/assets/81762d69-324a-414d-8a4a-6ab96d51fc4f">
+<img width="200" alt="see-participants" src="https://github.com/user-attachments/assets/81762d69-324a-414d-8a4a-6ab96d51fc4f">
 <img width="200" alt="participant-info" src="https://github.com/user-attachments/assets/2d4b0bb8-6801-4ce6-9f50-eae2a0c186ba">
 
 
 #### Messaging Entrants
 Organizers can send messages to entrants registered in a specific event. They can which entrants receive the message based on the entrant status.
 
-<img width="202" alt="message-entrants" src="https://github.com/user-attachments/assets/4585f46c-f274-47ae-b978-c63b65696a8c">
+<img width="200" alt="message-entrants" src="https://github.com/user-attachments/assets/4585f46c-f274-47ae-b978-c63b65696a8c">
 
 
 ## Admin Screen
@@ -125,7 +125,7 @@ US 02.02.02, US 02.06.01-02.06.03
 ## Organizer Cancel Winning Entrants who have yet to sign up
 US 02.06.04
 
-![image](https://github.com/user-attachments/assets/d0495fc5-ede0-4c35-ba9a-69d484b2749c)
+![CancelParticipants drawio](https://github.com/user-attachments/assets/7c3276c8-0367-4705-8954-1fe3798d26e9)
 
 
 ## Organizer Send Notification to Winning, Losing, and All Entrants
