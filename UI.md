@@ -89,7 +89,6 @@ These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
 US 01.01.01, US 01.06.01, US 01.08.01
 
 <img width="655" alt="Screen Shot 2024-12-02 at 1 23 48 PM" src="https://github.com/user-attachments/assets/44f76a83-3972-4290-90f3-0c2c97b57e56">
-![signupForEvent drawio](https://github.com/user-attachments/assets/3cc68b89-d805-4314-92eb-4ccd265adea3)
 
 
 ## Entrant Leave Waiting List
