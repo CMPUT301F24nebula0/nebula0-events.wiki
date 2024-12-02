@@ -120,7 +120,7 @@ US 02.01.01, US 02.02.01, US02.02.03-02.04.02, US 02.05.02
 ## Organizer View Winning, Canceled, Final Entrants
 US 02.02.02, US 02.06.01-02.06.03
 
-![image](https://github.com/user-attachments/assets/cc0fea7d-3e80-4175-bd87-3f03590713bc)
+![ShowParticipants drawio](https://github.com/user-attachments/assets/582c5435-a5eb-41d3-ab00-f4d4504e242c)
 
 
 ## Organizer Cancel Winning Entrants who have yet to sign up
@@ -134,7 +134,6 @@ US 02.07.01-02.07.03
 These messages appear as notifications to the user.
 
 ![image](https://github.com/user-attachments/assets/ddc78d0c-ab28-40e4-9d38-35525c664c5f)
-
 
 
 ## Admin Actions
