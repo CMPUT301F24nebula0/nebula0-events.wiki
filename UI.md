@@ -24,7 +24,7 @@ User home screen is the basic home screen where all users begin from after signi
 ## Entrant Screen
 Entrant screen allows users to view the events they have successfully been selected for and joined, events they are on the waitlist for, and notifications (see Notifications).
 
-//![image](https://github.com/user-attachments/assets/d115f194-2128-42e5-92dc-9bff6d5433be)
+
 <img width="200" alt="registered-events" src="https://github.com/user-attachments/assets/b78b83a8-f5df-4446-aeed-c846d65c27c4">
 
 
@@ -33,7 +33,7 @@ Entrant screen allows users to view the events they have successfully been selec
 #### Event Details
 Viewed by potential entrants for an event. Allowing them to see event information and register if desired.
 
-![image](https://github.com/user-attachments/assets/cd3fd86c-6cd8-4e6e-a732-fc1e55918a41)
+
 <img width="200" alt="event-details-registered" src="https://github.com/user-attachments/assets/ed762318-7cc8-4b4b-94a5-4f3b59f5e163">
 <img width="200" alt="event-details-registered-accepted" src="https://github.com/user-attachments/assets/bbb86788-8e9d-4b0f-b3c7-8c09431da79c">
 
@@ -58,7 +58,7 @@ Used by organizer to display event information such as description, registration
 #### Manage Participants
 Viewed by the organizer for a specific event. By clicking on a participant, they can see geolocation of where entrants registered from, message all entrants or entrants with specific registration status. Allows organizers to cancel winning entrants who have not confirmed their registration in time.
 
-![image](https://github.com/user-attachments/assets/cbc82d67-54a4-44a9-af81-5afa810b2ba4)
+
 <img width="203" alt="see-participants" src="https://github.com/user-attachments/assets/81762d69-324a-414d-8a4a-6ab96d51fc4f">
 <img width="200" alt="participant-info" src="https://github.com/user-attachments/assets/2d4b0bb8-6801-4ce6-9f50-eae2a0c186ba">
 
