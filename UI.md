@@ -18,7 +18,7 @@ Allows users to create a facility where they can then organize events for other 
 ## User Home Screen
 User home screen is the basic home screen where all users begin from after signing up. From here, they can navigate to other views.
 
-<img width="201" alt="home-screen-complete" src="https://github.com/user-attachments/assets/41493da0-016d-419d-8298-d487f7d57da2">
+<img width="200" alt="home-screen" src="https://github.com/user-attachments/assets/fb2c7a0b-dc2c-4619-a68f-d360894a2e6a">
 
 
 ## Entrant Screen
@@ -84,11 +84,10 @@ These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
 
 <img width="645" alt="Screen Shot 2024-12-02 at 1 17 38 PM" src="https://github.com/user-attachments/assets/c6082577-df53-4266-90c9-a6a879b849f1">
 
-## Switch between Entrant and Organizer for different home view modes
-![image](https://github.com/user-attachments/assets/e560061d-38be-42d4-a88c-a097227e2e7c)
-
 ## Entrant Scan, View, Join Waiting List
 US 01.01.01, US 01.06.01, US 01.08.01
+
+<img width="655" alt="Screen Shot 2024-12-02 at 1 23 48 PM" src="https://github.com/user-attachments/assets/44f76a83-3972-4290-90f3-0c2c97b57e56">
 
 ![image](https://github.com/user-attachments/assets/f2e2110f-8ed6-4aa1-8213-314c05cd77a4)
 
@@ -102,7 +101,6 @@ US 01.01.02
 US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, US 01.05.03
 
 ![image](https://github.com/user-attachments/assets/ea4b9378-4f4d-4151-88f9-9f334871ee3d)
-![AcceptEventInvitation drawio](https://github.com/user-attachments/assets/3bf86d64-2a5e-4da5-a70f-ceb4409906dc)
 
 
 
@@ -110,19 +108,19 @@ US 01.05.02 and US 01.05.03, as well as US 01.04.01, US 01.04.02, US 01.05.02, U
 US 02.01.03
 
 ![image](https://github.com/user-attachments/assets/173b6cbf-2d76-44cf-978b-7f8e94add63e)
-![createFacility drawio](https://github.com/user-attachments/assets/49360be0-cfb7-4e00-ba2a-02d41655ad6e)
 
 
 ## Organizer Create and Manage Event
 US 02.01.01, US 02.02.01, US02.02.03-02.04.02, US 02.05.02
 
-![createEvent drawio](https://github.com/user-attachments/assets/feff5f8f-f0b9-4de3-b0a2-bf324b19cc17)
+![image](https://github.com/user-attachments/assets/090e5c43-95e5-43f0-9079-e29397c1a8ed)
+![image](https://github.com/user-attachments/assets/e2e6599a-40af-4a86-827c-e03a390a0126)
 
 
 ## Organizer View Winning, Canceled, Final Entrants
 US 02.02.02, US 02.06.01-02.06.03
 
-![ShowParticipants drawio](https://github.com/user-attachments/assets/77776893-cf41-4c7d-9c08-98637aabddd7)
+![image](https://github.com/user-attachments/assets/cc0fea7d-3e80-4175-bd87-3f03590713bc)
 
 
 ## Organizer Cancel Winning Entrants who have yet to sign up
@@ -135,7 +133,7 @@ US 02.06.04
 US 02.07.01-02.07.03
 These messages appear as notifications to the user.
 
-![MessageEntrants drawio](https://github.com/user-attachments/assets/d40d1322-d560-498b-8d66-4a44a3e41159)
+![image](https://github.com/user-attachments/assets/ddc78d0c-ab28-40e4-9d38-35525c664c5f)
 
 
 
