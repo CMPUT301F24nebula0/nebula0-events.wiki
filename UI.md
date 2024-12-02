@@ -79,6 +79,7 @@ Admin home screen allows browsing and removal of Events, Profiles, Images, Facil
 # Story Boards
 ## Register and Modify Account
 These mock-ups and flows cover US 01.02.01-01.03.03, US 01.04.03, US 01.07.01
+<img width="716" alt="Screen Shot 2024-12-02 at 1 09 46 PM" src="https://github.com/user-attachments/assets/337256d0-b507-486b-89d1-d11416a24d46">
 
 ![image](https://github.com/user-attachments/assets/1c0046ed-0457-4048-a87c-e13a7f33de77)
 ![image](https://github.com/user-attachments/assets/8468e8dc-9191-41a1-81e3-25d3dbc42d47)
