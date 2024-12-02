@@ -18,7 +18,7 @@ Allows users to create a facility where they can then organize events for other 
 ## User Home Screen
 User home screen is the basic home screen where all users begin from after signing up. From here, they can navigate to other views.
 
-<img width="200" alt="home-screen" src="https://github.com/user-attachments/assets/fb2c7a0b-dc2c-4619-a68f-d360894a2e6a">
+<img width="201" alt="home-screen-complete" src="https://github.com/user-attachments/assets/41493da0-016d-419d-8298-d487f7d57da2">
 
 
 ## Entrant Screen
