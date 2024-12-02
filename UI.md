@@ -1,47 +1,80 @@
 # Main Screens
 
+
 ## User Info Screen
 Allows user to view and modify their contact info, profile picture, and notification settings. It also provides buttons to switch to Account Info Screen, drop down menu to switch to Organizer View (if entrant also acts as organizer), and button to open QR code scanner to register for an event.
 
 ![image](https://github.com/user-attachments/assets/5635837f-2a74-4d25-b3c4-fdb7c9772de9)
+<img width="203" alt="user-info" src="https://github.com/user-attachments/assets/0b19478b-a2db-4c85-9d56-c8d9f4fc3b93">
 
 
-## Home Screen
-### Entrant View
-Entrant home screen allows them to view the events they have successfully been selected for and joined, events they are on the waitlist for, and notifications.
+### User-Specific Screens
+
+#### Create Facility
+Allows users to create a facility where they can then organize events for other users to join.
+
+<img width="202" alt="create-facility" src="https://github.com/user-attachments/assets/11d47b28-530b-4a1c-bc4c-9eda8379ae17">
+
+
+## User Home Screen
+User home screen is the basic home screen where all users begin from after signing up. From here, they can navigate to other views.
+
+<img width="200" alt="home-screen" src="https://github.com/user-attachments/assets/fb2c7a0b-dc2c-4619-a68f-d360894a2e6a">
+
+
+## Entrant Screen
+Entrant screen allows users to view the events they have successfully been selected for and joined, events they are on the waitlist for, and notifications (see Notifications).
 
 ![image](https://github.com/user-attachments/assets/d115f194-2128-42e5-92dc-9bff6d5433be)
+<img width="200" alt="registered-events" src="https://github.com/user-attachments/assets/b78b83a8-f5df-4446-aeed-c846d65c27c4">
 
 
-### Organizer View
-Organizer home screen allows them to view past/upcoming events and add events, as well as view notifications. Can click on profile picture to switch to User Info Screen or click on drop down menu to switch to Entrant View (if organizer also acts as entrant).
+### Event-Specific Screens
+
+#### Event Details
+Viewed by potential entrants for an event. Allowing them to see event information and register if desired.
+
+![image](https://github.com/user-attachments/assets/cd3fd86c-6cd8-4e6e-a732-fc1e55918a41)
+<img width="200" alt="event-details-registered" src="https://github.com/user-attachments/assets/ed762318-7cc8-4b4b-94a5-4f3b59f5e163">
+<img width="200" alt="event-details-registered-accepted" src="https://github.com/user-attachments/assets/bbb86788-8e9d-4b0f-b3c7-8c09431da79c">
+
+
+## Organizer Screen
+Organizer screen allows users to view past/upcoming events and create new events.
 
 ![image](https://github.com/user-attachments/assets/c51d0f7f-d9b2-4f25-bbbd-5d47b4ac8a22)
+<img width="200" alt="organized-event-with-event" src="https://github.com/user-attachments/assets/6ed68b26-7b4e-409c-88a0-c34efac63486">
+
+
+### Organizer-Specific Screens
+
+#### Create/View Event Screen
+Used by organizer to display event information such as description, registration deadline, promotional poster/photo, generated QR code, participant capacity, and geolocation requirements.
+
+![image](https://github.com/user-attachments/assets/ffaec0de-0fc5-44f1-bbfc-56850e777899) 
+![image](https://github.com/user-attachments/assets/89e4de9d-afe8-41a5-a53f-15cd74653f25)
+<img width="203" alt="event-creation" src="https://github.com/user-attachments/assets/6e41ab98-8ac6-4914-855e-ba0762dd59fb">
+<img width="200" alt="organizer-event-details-they-organized" src="https://github.com/user-attachments/assets/0c361f8e-082d-403f-9aa3-72f1e2be3886">
+
+
+#### Manage Participants
+Viewed by the organizer for a specific event. By clicking on a participant, they can see geolocation of where entrants registered from, message all entrants or entrants with specific registration status. Allows organizers to cancel winning entrants who have not confirmed their registration in time.
+
+![image](https://github.com/user-attachments/assets/cbc82d67-54a4-44a9-af81-5afa810b2ba4)
+<img width="203" alt="see-participants" src="https://github.com/user-attachments/assets/81762d69-324a-414d-8a4a-6ab96d51fc4f">
+<img width="200" alt="participant-info" src="https://github.com/user-attachments/assets/2d4b0bb8-6801-4ce6-9f50-eae2a0c186ba">
+
+
+#### Messaging Entrants
+Organizers can send messages to entrants registered in a specific event. They can which entrants receive the message based on the entrant status.
+
+<img width="202" alt="message-entrants" src="https://github.com/user-attachments/assets/4585f46c-f274-47ae-b978-c63b65696a8c">
+
 
 ### Admin Mode
 Admin home screen allows browsing and removal of Events, Profiles, Images, Facilities, and QR Codes
 
 ![image](https://github.com/user-attachments/assets/113a22fa-958e-436c-9b73-8d3139f97c9e)
-
-
-## Create/View/Edit Event Screen
-Used by organizer to provide/modify event information such as description, registration deadline, promotional poster/photo, generated QR code, participant capacity, and geolocation requirements. The screen renders slightly differently depending on whether the event is being created of viewed/modified.
-
-![image](https://github.com/user-attachments/assets/ffaec0de-0fc5-44f1-bbfc-56850e777899) 
-![image](https://github.com/user-attachments/assets/89e4de9d-afe8-41a5-a53f-15cd74653f25)
-
-
-
-## Event Details
-Viewed by potential entrants for an event. Allowing them to see event information and register if desired.
-
-![image](https://github.com/user-attachments/assets/cd3fd86c-6cd8-4e6e-a732-fc1e55918a41)
-
-
-## Manage Participants
-Viewed by the organizer for a specific event. Allows them to see geolocation of where entrants registered from, message all entrants or entrants with specific registration status. Allows organizers to cancel winning entrants who have not confirmed their registration in time.
-
-![image](https://github.com/user-attachments/assets/cbc82d67-54a4-44a9-af81-5afa810b2ba4)
 
 
 
